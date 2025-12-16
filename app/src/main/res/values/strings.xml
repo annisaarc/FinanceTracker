@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DompetKu</string>
+
+    <string name="about_description">
+        DompetKu adalah aplikasi manajemen keuangan pribadi yang dibangun dengan Kotlin dan Room Database.\n\n
+        Fitur Unggulan:\n
+        • Pencatatan Pemasukan &amp; Pengeluaran\n
+        • Visualisasi Grafik Statistik\n
+        • Manajemen Data Aman\n\n
+    </string>
+</resources>

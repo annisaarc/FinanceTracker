@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#00838F</color>
+    <color name="primaryLightColor">#E0F7FA</color> <color name="backgroundColor">#F8F9FA</color>
+    <color name="surfaceColor">#FFFFFF</color> <color name="textPrimary">#263238</color>
+    <color name="textSecondary">#757575</color>
+
+    <color name="colorIncome">#43A047</color> <color name="colorExpense">#E53935</color> <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
